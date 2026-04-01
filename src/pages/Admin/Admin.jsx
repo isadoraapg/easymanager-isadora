@@ -1,4 +1,5 @@
-import { Link } from 'react-router-dom';
+import { Link, Outlet } from "react-router-dom";
+
 import './Admin.css';
 
 function Admin() {
@@ -22,7 +23,13 @@ function Admin() {
                     <h2>Acomodação</h2>
                     <p>Cadastre, edite e controle as acomodações oferecidas.</p>
                 </Link>
+                <Link to="/fornecedores" className="admin-card">
+                    <h2>Fornecedores</h2>
+                    <p>Gerencie sua lista de fornecedores.</p>
+                </Link>
+
             </div>
+            <Outlet />
         </div>
     );
 }

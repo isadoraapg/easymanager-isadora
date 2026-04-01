@@ -23,7 +23,6 @@
 
 .search-container {
     flex: 1;
-    max-width: 400px;
 }
 
 .search-input {
@@ -192,6 +191,32 @@
     font-size: 16px;
 }
 
+.header-actions {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    width: 100%;
+
+}
+
+.add-hospede-btn {
+    background-color: #142F0E;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background 0.2s, transform 0.2s;
+    box-shadow: 0 2px 8px rgba(20, 47, 14, 0.08);
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+    white-space: nowrap;
+}
+
 /* Responsividade */
 @media (max-width: 768px) {
     .hospedes-container {
@@ -242,4 +267,40 @@
     .hospedes-header h1 {
         font-size: 1.25rem;
     }
+}
+
+/* Define larguras para cada coluna — ajuste como preferir */
+.hospedes-table th:nth-child(1),
+.hospedes-table td:nth-child(1) {
+    width: 25%; /* Nome */
+}
+
+.hospedes-table th:nth-child(2),
+.hospedes-table td:nth-child(2) {
+    width: 15%; /* Documento */
+}
+
+.hospedes-table th:nth-child(3),
+.hospedes-table td:nth-child(3) {
+    width: 12%; /* Telefone */
+}
+
+.hospedes-table th:nth-child(4),
+.hospedes-table td:nth-child(4) {
+    width: 18%; /* Email */
+}
+
+.hospedes-table th:nth-child(5),
+.hospedes-table td:nth-child(5) {
+    width: 12%; /* Data de Nascimento */
+}
+
+.hospedes-table th:nth-child(6),
+.hospedes-table td:nth-child(6) {
+    width: 10%; /* Gênero */
+}
+
+.hospedes-table th:nth-child(7),
+.hospedes-table td:nth-child(7) {
+    width: 8%; /* Ações */
 }
